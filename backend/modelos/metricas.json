@@ -1,0 +1,24 @@
+{
+  "aspirados": {
+    "modelo": "XGBRegressor",
+    "tipo": "regresion",
+    "MAE": 1.48,
+    "RMSE": 2.14,
+    "R2": 0.93,
+    "validacion": "hold-out 80/20 aleatorio (ver limitaciones: posible fuga por pacientes repetidos)"
+  },
+  "maduros": {
+    "modelo": "CatBoostClassifier",
+    "tipo": "clasificacion 3 clases (bajo/medio/alto)",
+    "accuracy": 0.85,
+    "f1_macro": 0.86,
+    "validacion": "validacion cruzada estratificada, 5 folds"
+  },
+  "calidad": {
+    "modelo": "CatBoostClassifier con pesos de clase",
+    "tipo": "clasificacion 3 clases (alta/media/baja)",
+    "accuracy": 0.81,
+    "f1_macro": 0.80,
+    "validacion": "hold-out 80/20 estratificado"
+  }
+}

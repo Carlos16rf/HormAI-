@@ -93,7 +93,7 @@
       });
 
       try {
-        const res = await fetch(`http://localhost:5000/predecir/${endpoint}`, {
+        const res = await fetch(`/predecir/${endpoint}`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(datos)
